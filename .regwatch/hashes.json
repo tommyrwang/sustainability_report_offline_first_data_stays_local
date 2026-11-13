@@ -1,11 +1,11 @@
 {
-  "fsc_roadmap": "3f8acbe0341ea22ee4134dd8835534b051454ad09bae5db626758ba008b39135",
-  "fsc_qa": "f1a70c3549c8d7ff8ae8567eb28c4086afa0d6834b377d93d827d4f1465bd8d3",
+  "fsc_roadmap": "9e506db097c0442eee69784b31e8ef2c848c56ab4db7c1bd35c3b7677b63074e",
+  "fsc_qa": "c4dea4a1d35fa09221a95b3cef8d1f467c83818315c07eaf5b277f4cf39c4a48",
   "twse_guidance": "713fb105a8365c4a1afea86600b8903eefe4fcfe04e5a93f3ad4f13a0b036e96",
-  "annual_report_rules": "2549e857fcb3f19429b4933c1e18a5b27046f8b364c1227ae404bd324fb3a525",
-  "sustainability_report_rules": "51cc9a525ec7aa94931f98603cd462ca91321920750f231c86bdb1e8088f948d",
-  "moenv_ghg_rules": "b6182178a1d1e7efa24c1f9f385348a406b462241dcb6609c639fffc2f0f04f4",
-  "climate_act": "753de31207feb294f547709bd45cf5295738ac242dcf6a34abd6f3208b9d4eae",
+  "annual_report_rules": "a4ff79b509bdab6fff741fafe1244adccdde993662674c3450236dfdeed0f9ad",
+  "sustainability_report_rules": "d458a804b6be5255a8609fa8f524e19405186f3cc8ee21ec6f2aaf1c6c8ca480",
+  "moenv_ghg_rules": "e59f2d7f48505384d914c3fdd692a5246dec39537155d9912458acdef13b476d",
+  "climate_act": "823452ce82df3618464975df2dfafda02c1f13933c8acf093215a73efaacc9e5",
   "carbon_fee": "",
   "issb_standards": "1dae26f55fda8fd14ec86e41e82167f67126883ddb01ef20beb041f15937d794",
   "sasb_standards": "f29698455af0978882cdb2068cfd5506266850a085dd46a6ca5d80b942ecc7df"
